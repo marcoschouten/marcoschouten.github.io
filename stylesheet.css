@@ -150,6 +150,8 @@ img {
 .pub-teaser img {
   display: block;
   width: 100%;
+  aspect-ratio: 5 / 3;
+  object-fit: contain;
   border-radius: 8px;
   transition: transform 0.25s ease;
 }
@@ -302,8 +304,8 @@ img {
 }
 
 .site-footer {
-  margin-top: 32px;
-  padding: 16px 20px 0;
+  margin: 32px 20px 0;
+  padding: 16px 0 0;
   border-top: 1px solid #e5e5e5;
   color: #595959;
   font-size: 12px;
