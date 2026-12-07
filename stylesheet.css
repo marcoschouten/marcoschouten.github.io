@@ -68,7 +68,16 @@ img {
 
 .intro-photo {
   flex: 0 0 30%;
+  margin: 0;
   padding: 20px;
+}
+
+.photo-credit {
+  margin-top: 6px;
+  text-align: center;
+  color: #595959;
+  font-size: 12px;
+  font-style: italic;
 }
 
 .avatar {
